@@ -23,6 +23,7 @@
 #      automation. Multi-date ranges like "17/01/2025-21/02/2025" use
 #      the LAST (end) date.
 #   7. ERROR: a Markdown link pasted into another link's destination.
+#   8. ERROR: an event heading contradicts the sidebar title on date or edition.
 #
 # Usage (after bundle install): bash .github/scripts/content-lint.sh
 # Exits 1 on ERRORs, 0 otherwise. Warnings always print but never fail.
@@ -138,9 +139,9 @@ while IFS= read -r f; do
   fi
 done < <(find docs/Events -maxdepth 1 -name '*.md' -type f 2>/dev/null)
 
-# --- Check 7: nested Markdown in link destinations ----------------------------
+# --- Checks 7–8: link destinations and event headings -------------------------
 # The Ruby check prints each offending source file and line.
-bundle exec ruby .github/scripts/lint-link-destinations.rb || exit 1
+bundle exec ruby .github/scripts/lint-markdown.rb || exit 1
 
 if [ "$errors" -gt 0 ]; then
   echo "content-lint: $errors error(s)." >&2
