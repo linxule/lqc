@@ -14,3 +14,5 @@ jobs:
           bundler-cache: true
       - name: Run content lint
         run: bash .github/scripts/content-lint.sh
+      - name: Test event heading comparisons
+        run: bundle exec ruby .github/tests/event-headings.rb
