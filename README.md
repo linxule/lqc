@@ -283,6 +283,7 @@ Click the red X (or the **Details** link beside it) to see what the check is com
 
 - A new event file is missing the `.md` extension (Jekyll will silently skip it).
 - An event file has ended up outside `docs/Events/`.
+- A link was pasted inside another link. Replace `[Name]([old link](URL))` with `[Name](URL)`.
 - Two events in the same year are using the same `nav_order` letter.
 - A page still has a `TBD` or `TBC` placeholder left in it.
 - An event's title date has passed but it's still marked `Upcoming Events`.
