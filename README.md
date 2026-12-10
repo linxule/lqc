@@ -338,4 +338,4 @@ If you think one of these needs updating, email the committee first — someone 
 
 This site is built with [Jekyll](https://jekyllrb.com) using the [Just the Docs](https://just-the-docs.github.io/just-the-docs/) theme and hosted on [GitHub Pages](https://pages.github.com). Changes pushed to the `main` branch are automatically published within 1–2 minutes.
 
-Developers and AI assistants working on the site's structure, build, or CI should consult `CLAUDE.md` in the repository root for architecture notes and local development instructions.
+Developers and AI assistants working on the site's structure, build, or CI should consult [AGENTS.md](https://github.com/linxule/lqc/blob/main/AGENTS.md) in the repository root for architecture notes and local development instructions.
