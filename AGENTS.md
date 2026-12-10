@@ -72,8 +72,8 @@ All of these have shipped bugs before; the rules exist for a reason.
 ## CI guardrails
 
 - **`.github/workflows/ci.yml`** — `bundle exec jekyll build` on PRs. Catches Jekyll/Liquid errors.
-- **`.github/workflows/pages.yml`** — build + deploy on push to `main`.
-- **`.github/workflows/content-lint.yml`** — runs `.github/scripts/content-lint.sh` on PRs and `main`. The lint is a ~100-line bash script; the header comment enumerates its six checks (ERROR: extensionless files, wrong-directory events, `parent == grand_parent`; WARN: duplicate nav_order, TBD/TBC placeholders, past-dated upcoming events). Extend this script when new content patterns start recurring.
+- **`.github/workflows/pages.yml`** — runs content lint before building and deploying on push to `main`.
+- **`.github/workflows/content-lint.yml`** — runs `.github/scripts/content-lint.sh` on PRs. The script header lists the checks. The link-destination check uses the Kramdown parser from the site bundle. Extend this script when new content patterns start recurring.
 
 ## Editing guidance
 

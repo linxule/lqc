@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Content lint for LQC Jekyll site.
 #
-# Catches six classes of bugs that have shipped in past PRs:
+# Checks for content mistakes that have reached the live site:
 #   1. ERROR: regular files in docs/Events/ without a .md extension
 #      (Jekyll silently skips them, causing invisible duplicate drafts).
 #   2. ERROR: .md files whose front matter declares parent: "Upcoming Events"
@@ -22,8 +22,9 @@
 #      "forgot to flip parent to Past Events" case without full lifecycle
 #      automation. Multi-date ranges like "17/01/2025-21/02/2025" use
 #      the LAST (end) date.
+#   7. ERROR: a Markdown link pasted into another link's destination.
 #
-# Usage: bash .github/scripts/content-lint.sh
+# Usage (after bundle install): bash .github/scripts/content-lint.sh
 # Exits 1 on ERRORs, 0 otherwise. Warnings always print but never fail.
 
 set -u
@@ -136,6 +137,10 @@ while IFS= read -r f; do
     echo "WARN: $f is marked 'parent: Upcoming Events' but its title date ($last_date) is in the past. Flip to 'parent: Past Events'?"
   fi
 done < <(find docs/Events -maxdepth 1 -name '*.md' -type f 2>/dev/null)
+
+# --- Check 7: nested Markdown in link destinations ----------------------------
+# The Ruby check prints each offending source file and line.
+bundle exec ruby .github/scripts/lint-link-destinations.rb || exit 1
 
 if [ "$errors" -gt 0 ]; then
   echo "content-lint: $errors error(s)." >&2
