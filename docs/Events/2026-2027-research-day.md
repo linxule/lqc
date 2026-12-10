@@ -8,7 +8,7 @@ has_children: false
 has_toc: true
 ---
 
-# 2025-2026 Annual Research Day [University of Southampton Business School, 20/11/2026]
+# 2026-2027 Annual Research Day [University of Southampton Business School, 20/11/2026]
 
 **Date:** Friday, November 20, 2026
 
@@ -29,11 +29,11 @@ Thank you all for your wonderful engagement--we are looking forward to seeing al
 
 A big thank you to the 2026-2027 L+QC Research Day Organising Committee:
 
-[Gloria Kutscher]([https://www.bayes.city.ac.uk/faculties-and-research/experts/joelle-evans](https://www.southampton.ac.uk/people/5z6trn/doctor-gloria-kutscher))
+[Gloria Kutscher](https://www.southampton.ac.uk/people/5z6trn/doctor-gloria-kutscher)
 
-[Kendall Smith]([https://www.bayes.citystgeorges.ac.uk/faculties-and-research/experts/alessandro-giudici](https://www.london.edu/phd/profiles/kendall-smith))
+[Kendall Smith](https://www.london.edu/phd/profiles/kendall-smith)
 
-[Poornika Ananth]([https://www.wbs.ac.uk/about/person/marjolaine-rostain/](https://researchportal.bath.ac.uk/en/persons/poornika-ananth/))
+[Poornika Ananth](https://researchportal.bath.ac.uk/en/persons/poornika-ananth/)
 
 Fatima Ali [F.A.Ali@soton.ac.uk](mailto:F.A.Ali@soton.ac.uk)
 

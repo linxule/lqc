@@ -26,6 +26,7 @@ back_to_top_text: "Back to top"
 # Hide pages
 exclude:
   - discussions/
+  - AGENTS.md
   - CLAUDE.md
 
 # Jekyll `defaults` blocks. Order matters: broader scopes first, narrower
